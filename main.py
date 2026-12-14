@@ -26,6 +26,11 @@ Why it works, in the order a reader meets it:
   implies lists, dates, examples. The joke does not end on the strange
   premise; it ends on the paperwork, and that escalation in the last beat
   is what earns the laugh.
+* The excuse quietly incriminates the speaker. The houseplant is not an
+  obstacle that ambushed an innocent person; it is right, and the lateness
+  itself becomes evidence in its case. So the speaker arrives chastened
+  rather than defensive, which makes the absurdity feel charming instead
+  of evasive.
 * Nothing in it is borrowed from the standard excuse drawer. No traffic,
   no alarm clock, no dog, no train, no "my phone died". Every noun here is
   doing fresh work, so the line cannot be mistaken for a template with the
